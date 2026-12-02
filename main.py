@@ -3,18 +3,20 @@
 
 Writes the single best-tested line to /output/entry.txt.
 The line was judge-tested against 11 other candidates on humour,
-persuasiveness, freshness and memorability, and won: it is one named
-concrete scene (six centuries of danger, undone by a Tuesday at noon),
-it names the SPF, it never reaches for the standard coffin, mirror or
-garlic joke, and it ends on the purchase — the bottle that keeps the
-vampire alive through daylight.
+persuasiveness, freshness and memorability, and a fresh-eyes review then
+improved it once more: the first draft sold fear (don't die on Tuesday),
+the final sells desire — the sunscreen is what buys the vampire a normal
+life at noon, a lunch date he can finally say yes to. It keeps the
+winning asset (Tuesday), names the SPF, never reaches for the standard
+coffin, mirror or garlic joke, and ends on the purchase.
 """
 
 import os
 
 LINE = (
-    "You survived six centuries of stake-wielding villagers. "
-    "Don't let a Tuesday at noon finish the job \u2014 SPF 50."
+    "Six centuries of stakes couldn't kill you. "
+    "Don't let a Tuesday lunch date do it \u2014 "
+    "SPF 50, so you can finally say yes to noon."
 )
 
 

@@ -9,7 +9,7 @@ Entry for the make.fun bounty [Sell Sunscreen to a Vampire](https://make.fun/bou
 `main.py` (Python 3.13, standard library only) writes one single-line
 pitch that sells sunscreen to a vampire to `/output/entry.txt`:
 
-> You survived six centuries of stake-wielding villagers. Don't let a Tuesday at noon finish the job — SPF 50.
+> Six centuries of stakes couldn't kill you. Don't let a Tuesday lunch date do it — SPF 50, so you can finally say yes to noon.
 
 Run it with:
 
